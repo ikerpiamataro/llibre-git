@@ -1,0 +1,3 @@
+Capitol1: Introduccio a Git
+Capitol2: Flux de treball basic
+Capitol3: Repositoris remots
