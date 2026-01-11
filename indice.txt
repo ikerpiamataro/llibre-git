@@ -2,3 +2,4 @@ Capitol1: Introduccio a Git
 Capitol2: Flux de treball basic
 Capitol3: Gestio de branques
 Capitol4: Repositoris remots
+Capítol 5: Conceptes avançats
